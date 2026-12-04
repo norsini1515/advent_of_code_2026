@@ -90,7 +90,7 @@ if __name__ == '__main__':
     log.configure('day3', level=log.DEBUG)
     logger.section('Starting day 3 solution')
 
-    forest_path: Path = inputdir / FOREST_FILE
+    forest_path: Path = inputdir / 'day3' / FOREST_FILE
     forest: np.ndarray = read_forest(forest_path)
     if forest.size == 0:
         logger.error("Forest is empty")
